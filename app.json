@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Gravity Flip",
+    "slug": "gravity-flip",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0a0614",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0614"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourcompany.gravityflip",
+      "infoPlist": {
+        "UIRequiresFullScreen": true
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0a0614"
+      },
+      "package": "com.yourcompany.gravityflip"
+    }
+  }
+}
